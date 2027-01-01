@@ -1,0 +1,6 @@
+Lean 4.33.0, Mathlib v4.33.0: `lake env lean Cycles.lean`, no error, no warning, no sorry.
+'SharedEnzyme.core_of_excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEnzyme.exists_assignment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEnzyme.two_charpoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEnzyme.two_hurwitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedEnzyme.fast_block' depends on axioms: [propext, Classical.choice, Quot.sound]

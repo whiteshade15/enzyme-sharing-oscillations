@@ -1,0 +1,24 @@
+== core 1: 3-cycle, E on two reactions, third one enzyme-free
+   species 7  dimension of the class 5
+   s = 1  Routh signs ++++-+  -> eigenvalues with positive real part: 2
+   s* = [0.039692668866901796995 +/- 2.99e-22]
+   Liu criterion: Delta_1..Delta_3 > 0, a_N > 0, Delta_4(s*) = 0, derivative = [-459.601 +/- 2.41e-4]
+   omega = [0.141884770974223 +/- 4.93e-16]  other real parts: [-3.9662, -2.2007, -0.2766]
+   first Lyapunov coefficient (up to a positive factor): [-0.219152261452 +/- 4.52e-13]
+   OK: supercritical Hopf bifurcation, stable limit cycle for s slightly above s*
+== core 2: reaction 1 (free) returns X to 0 and feeds 2; E on 0 and 2
+   species 7  dimension of the class 5
+   s = 1  Routh signs ++++-+  -> eigenvalues with positive real part: 2
+   s* = [0.15234610419659024002 +/- 4.01e-21]
+   Liu criterion: Delta_1..Delta_3 > 0, a_N > 0, Delta_4(s*) = 0, derivative = [-8.85343e+8 +/- 4.75e+2]
+   omega = [0.406729970202428 +/- 1.91e-16]  other real parts: [-23.9353, -12.434, -0.8623]
+   first Lyapunov coefficient (up to a positive factor): [-0.00890081197019 +/- 1.12e-15]
+   OK: supercritical Hopf bifurcation, stable limit cycle for s slightly above s*
+== core 3: 4-cycle, the same enzyme on ALL reactions, one recycled cofactor
+   species 10  dimension of the class 7
+   s = 1  Routh signs ++++++-+  -> eigenvalues with positive real part: 2
+   s* = [0.050128537246072722914 +/- 4.10e-22]
+   Liu criterion: Delta_1..Delta_5 > 0, a_N > 0, Delta_6(s*) = 0, derivative = [-7.66331e+37 +/- 1.26e+31]
+   omega = [0.311376430321366 +/- 2.50e-16]  other real parts: [-248.5145, -221.0498, -119.7168, -12.2968, -0.3452]
+   first Lyapunov coefficient (up to a positive factor): [-0.0423107988697 +/- 1.35e-14]
+   OK: supercritical Hopf bifurcation, stable limit cycle for s slightly above s*

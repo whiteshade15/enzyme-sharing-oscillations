@@ -1,0 +1,4 @@
+instances 148  (core, success): {(2, True): 72, (1, True): 51, (3, True): 25}
+largest eigenvalue error per core {1: np.float64(1.3685292749173961e-05), 2: np.float64(1.919138696150862e-05), 3: np.float64(0.00014616645888980393)}
+example after Theorem C: core 3  unstable eigenvalues [0.0435-0.3557j 0.0435+0.3557j]
+4-cycles: patterns 18  partially shared and unstable 11

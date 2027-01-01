@@ -1,0 +1,9 @@
+shared a1 : terms 10  smallest coefficient 1
+shared a3 : terms 12  smallest coefficient 1
+shared a1*a2-a3 : terms 158  smallest coefficient 1
+shared : active (vertex, facet) pairs 48  all negative with an unbinding term
+not shared a1 : terms 10  smallest coefficient 1
+not shared a3 : terms 10  smallest coefficient 1
+not shared a1*a2-a3 : terms 160  smallest coefficient 1
+not shared : active (vertex, facet) pairs 48  all negative with an unbinding term
+OK
